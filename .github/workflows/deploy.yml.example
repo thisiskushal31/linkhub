@@ -1,0 +1,48 @@
+# Example GitHub Actions workflow for deploying to GitHub Pages
+# Copy this file to .github/workflows/deploy.yml and update the repository URL
+
+name: Deploy to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+
+jobs:
+  build-and-deploy:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Install dependencies
+        run: |
+          npm install
+
+      - name: Build
+        run: npm run build
+
+      - name: Generate sitemap
+        run: npm run generate-sitemap
+
+      - name: Copy sitemap and robots.txt to dist
+        run: |
+          cp sitemap.xml dist/
+          cp sitemap-homepage-only.xml dist/
+          cp robots.txt dist/
+
+      - name: Deploy to GitHub Pages
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./dist
+
+# Instructions:
+# 1. Copy this file to .github/workflows/deploy.yml
+# 2. Update your repository settings to enable GitHub Pages
+# 3. Push to main branch to trigger deployment
+# 4. Your site will be available at https://yourusername.github.io/your-repo-name

@@ -3,103 +3,57 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-
-    <meta
-      http-equiv="Content-Security-Policy"
-      content="
-      default-src 'self';
-      script-src 'self' 'unsafe-inline' 'unsafe-eval';
-      style-src 'self' 'unsafe-inline' https://fonts.googleapis.com;
-      font-src 'self' https://fonts.gstatic.com;
-      img-src 'self' data: https: blob:;
-      connect-src 'self' https://api.github.com;
-      frame-src 'self' https://www.youtube.com https://gist.github.com;
-      object-src 'none';
-      base-uri 'self';
-      form-action 'self';
-      frame-ancestors 'none';
-      upgrade-insecure-requests;
-    "
-    />
-
-    <title>
-      Your Name | Platform Engineer & DevOps Specialist | Tech Resources Hub
-    </title>
-    <meta
-      name="description"
-      content="Platform Engineer & DevOps Specialist building scalable cloud infrastructure. Access curated links to professional profiles, projects, courses, tools, and resources for DevOps, Platform Engineering, and Software Development."
-    />
-    <meta
-      name="keywords"
-      content="Platform Engineer, DevOps Engineer, Software Engineer, Cloud Infrastructure, Kubernetes, Docker, AWS, CI/CD, GitOps, DevSecOps, Platform Engineering, Automation, Infrastructure as Code, Terraform, Microservices, Cloud-Native, Site Reliability Engineering, SRE"
-    />
+    <title>Your Blog Name | Modern React Blog with TypeScript and Tailwind CSS</title>
+    <meta name="description" content="A modern, configurable blog built with React, TypeScript, and Tailwind CSS. Features dark mode, responsive design, SEO optimization, and automated sitemap generation." />
     <meta name="author" content="Your Name" />
-    <link rel="canonical" href="https://yourusername.github.io/repo-name/" />
+    <meta name="keywords" content="blog, react, typescript, tailwind, javascript, web development, frontend, modern web, responsive design, dark mode, seo, sitemap, github pages" />
+    
+    <!-- Google Search Console Verification -->
+    <meta name="google-site-verification" content="YOUR_GOOGLE_VERIFICATION_CODE" />
 
     <!-- Open Graph / Facebook -->
-    <meta property="og:type" content="profile" />
-    <meta
-      property="og:title"
-      content="Your Name | Platform Engineer & DevOps Specialist | Tech Resources Hub"
-    />
-    <meta
-      property="og:description"
-      content="Platform Engineer & DevOps Specialist building scalable cloud infrastructure. Access curated links to professional profiles, projects, courses, tools, and resources for DevOps, Platform Engineering, and Software Development."
-    />
-    <meta
-      property="og:image"
-      content="https://yourusername.github.io/repo-name/og.png"
-    />
-    <meta property="og:url" content="https://yourusername.github.io/repo-name/" />
-    <meta
-      property="og:site_name"
-      content="Your Name - Platform Engineering & DevOps"
-    />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Your Blog Name | Modern React Blog with TypeScript and Tailwind CSS" />
+    <meta property="og:description" content="A modern, configurable blog built with React, TypeScript, and Tailwind CSS. Features dark mode, responsive design, SEO optimization, and automated sitemap generation." />
+    <meta property="og:image" content="https://yourusername.github.io/your-blog-repo/og.png" />
+    <meta property="og:url" content="https://yourusername.github.io/your-blog-repo/" />
 
     <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:site" content="@yourusername" />
-    <meta name="twitter:creator" content="@yourusername" />
-    <meta
-      name="twitter:title"
-      content="Your Name | Platform Engineer & DevOps Specialist | Tech Resources"
-    />
-    <meta
-      name="twitter:description"
-      content="Platform Engineer & DevOps Specialist building scalable cloud infrastructure. Access curated tech resources, projects, and learning materials."
-    />
-    <meta
-      name="twitter:image"
-      content="https://yourusername.github.io/repo-name/og.png"
-    />
+    <meta name="twitter:title" content="Your Blog Name | Modern React Blog with TypeScript and Tailwind CSS" />
+    <meta name="twitter:description" content="A modern, configurable blog built with React, TypeScript, and Tailwind CSS. Features dark mode, responsive design, SEO optimization, and automated sitemap generation." />
+    <meta name="twitter:image" content="https://yourusername.github.io/your-blog-repo/og.png" />
 
     <!-- Structured Data -->
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "Person",
-        "name": "Your Name",
-        "jobTitle": "Platform Engineer & DevOps Specialist",
-        "description": "Platform Engineer and DevOps Specialist sharing knowledge on cloud infrastructure, automation, platform engineering, and software development. Building scalable solutions with modern technologies.",
-        "url": "https://yourusername.github.io/repo-name/",
+        "@type": "WebSite",
+        "name": "Your Blog Name",
+        "description": "A modern, configurable blog built with React, TypeScript, and Tailwind CSS. Features dark mode, responsive design, SEO optimization, and automated sitemap generation.",
+        "url": "https://yourusername.github.io/your-blog-repo/",
+        "author": {
+          "@type": "Person",
+          "name": "Your Name"
+        },
+        "publisher": {
+          "@type": "Person",
+          "name": "Your Name"
+        },
         "sameAs": [
           "https://github.com/yourusername",
           "https://www.linkedin.com/in/yourusername/",
-          "https://yourusername.github.io"
+          "https://twitter.com/yourusername"
         ],
-        "knowsAbout": [
-          "Platform Engineering",
-          "DevOps",
-          "Cloud Infrastructure",
-          "Kubernetes",
-          "Docker",
-          "AWS",
-          "CI/CD",
-          "GitOps",
-          "Infrastructure as Code",
-          "Terraform",
-          "Microservices",
-          "Site Reliability Engineering"
+        "about": [
+          "Web Development",
+          "React",
+          "TypeScript",
+          "Tailwind CSS",
+          "Frontend Development",
+          "Modern Web Technologies",
+          "Responsive Design",
+          "SEO Optimization"
         ]
       }
     </script>
@@ -121,7 +75,7 @@
     <script>
       (function () {
         try {
-          var storageKey = "portfolio-theme";
+          var storageKey = "blog-theme";
           var theme = localStorage.getItem(storageKey);
           var root = document.documentElement;
           if (theme === "dark") {

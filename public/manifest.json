@@ -1,7 +1,7 @@
 {
-  "name": "Your Name | Platform Engineer & DevOps Specialist | Tech Resources Hub",
-  "short_name": "Your Tech Hub",
-  "description": "Platform Engineer & DevOps Specialist building scalable cloud infrastructure. Access curated links to professional profiles, projects, courses, tools, and resources for DevOps, Platform Engineering, and Software Development.",
+  "name": "Kushal Gupta | Software Engineering, Automation & Cloud Blog",
+  "short_name": "Kushal Gupta | Tech Blog",
+  "description": "Software engineering blog by Kushal Gupta covering automation, cloud infrastructure, DevOps, Kubernetes, AWS, Terraform, CI/CD, GitOps, DevSecOps, and platform engineering.",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#0a192f",
@@ -19,7 +19,5 @@
       "purpose": "any maskable"
     }
   ],
-  "lang": "en",
-  "categories": ["productivity", "utilities", "developer tools"],
-  "keywords": ["platform engineering", "devops", "cloud infrastructure", "kubernetes", "docker", "aws", "ci/cd", "gitops", "terraform", "microservices", "site reliability engineering", "sre", "automation", "infrastructure as code"]
+  "lang": "en"
 }
